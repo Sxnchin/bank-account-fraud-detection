@@ -1,0 +1,22 @@
+# --- Data (large / licensed; download separately, see README) ---
+*.csv
+!results/*.csv
+data/
+bank-account-fraud-dataset-neurips-2022/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# --- Model artifacts ---
+models/
+*.pkl
+*.joblib
+
+# --- OS / editor ---
+.DS_Store
+.vscode/
+.idea/
