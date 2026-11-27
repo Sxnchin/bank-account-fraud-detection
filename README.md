@@ -12,8 +12,9 @@ Feedzai **Bank Account Fraud (BAF)** dataset, `Base.csv` variant (1M application
 src/
   config.py           paths, random seed, column groups, split definition
   plot_style.py       shared figure styling
+  preprocessing.py    reusable transforms (sentinels, one-hot, LR imputer + scaler)
   01_eda.py           exploratory data analysis
-  02_preprocess.py    (stage 2)
+  02_preprocess.py    cleaning, temporal split, encoding -> data/*.parquet
   03_models.py        (stage 3)
   04_evaluate.py      (stage 4)
 figures/              report-ready PNGs
@@ -39,11 +40,25 @@ results/              metrics tables (CSV) and written summaries (Markdown)
 Run the scripts in order from the project root:
 
 ```bash
-python src/01_eda.py
+python src/01_eda.py          # ~10 s: EDA figures + results/eda_summary.md
+python src/02_preprocess.py   # ~10 s: writes data/{train,val,test}.parquet
 ```
 
 All randomness is seeded (`SEED = 42` in `src/config.py`).
 
+## Data split
+
+Temporal, no shuffling (matches the BAF paper):
+
+| Split | Months | Purpose |
+|---|---|---|
+| train | 0-4 | fit models during hyper-parameter tuning |
+| validation | 5 | choose hyper-parameters |
+| test | 6-7 | final evaluation, used once |
+
+Final models are refit on months 0-5 before scoring the test months.
+
 ## Results
 
-See `results/eda_summary.md` (more to come).
+- `results/eda_summary.md`: EDA findings
+- `results/preprocessing_summary.md`: every preprocessing decision and why

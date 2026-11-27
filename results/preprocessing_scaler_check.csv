@@ -1,0 +1,3 @@
+set,max_abs_column_mean,min_column_std,max_column_std,any_nan_after
+train (fit here),2.6160532e-07,0.9999998,1.0000001,False
+validation (transform only),1.4510998,0.4867168,1.2422582,False

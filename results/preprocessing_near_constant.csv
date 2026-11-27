@@ -1,0 +1,6 @@
+column,n_unique,top_value,top_share,minority_rows,fraud_rate_minority,fraud_rate_majority,fisher_p_value,decision
+source,2,INTERNET,0.9927835479484621,5737,0.013944570332926617,0.010226138166263754,0.008319280509950656,keep (near-constant but informative)
+device_fraud_count,1,0,1.0,0,,0.010252972053701372,,drop (constant)
+current_address_months_count_is_missing,2,0,0.9961924001464171,3027,0.002973240832507433,0.010280796300832616,7.294204423933479e-06,keep (near-constant but informative)
+session_length_in_minutes_is_missing,2,0,0.9980968290127284,1513,0.008592200925313946,0.010256138812011957,0.6097295049500435,"drop (near-constant, no fraud signal)"
+device_distinct_emails_8w_is_missing,2,0,0.9996113153766908,309,0.009708737864077669,0.010253183671414909,1.0,"drop (near-constant, no fraud signal)"
