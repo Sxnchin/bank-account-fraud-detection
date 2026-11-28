@@ -1,0 +1,34 @@
+{
+  "seed": 42,
+  "selection_metric": "validation recall at 5% FPR (tie-break PR-AUC)",
+  "logistic_regression": {
+    "C": 0.0001,
+    "class_weight": "balanced",
+    "max_iter": 5000,
+    "preprocessing": "median impute + StandardScaler (fit on train)"
+  },
+  "lightgbm": {
+    "objective": "binary",
+    "metric": "auc",
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0,
+    "random_state": 42,
+    "deterministic": true,
+    "force_row_wise": true,
+    "verbose": -1,
+    "num_leaves": 15,
+    "min_child_samples": 500,
+    "n_estimators": 464,
+    "scale_pos_weight": 96.53
+  },
+  "random_forest": {
+    "min_samples_leaf": 10,
+    "n_estimators": 300,
+    "max_features": "sqrt",
+    "max_samples": 0.25,
+    "class_weight": "balanced_subsample"
+  }
+}
