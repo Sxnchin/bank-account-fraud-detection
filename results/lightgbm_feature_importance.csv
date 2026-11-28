@@ -1,0 +1,34 @@
+feature,gain_share
+housing_status (all levels),0.3848297066837641
+device_os (all levels),0.16011929716908796
+prev_address_months_count,0.061409408635961074
+has_other_cards,0.04716296233387574
+keep_alive_session,0.04591034590726741
+name_email_similarity,0.0341501554953131
+current_address_months_count,0.02271938822050208
+credit_risk_score,0.02120506875990636
+phone_home_valid,0.019131946019679835
+income,0.018253997149078296
+velocity_4w,0.017041030702077072
+bank_branch_count_8w,0.01629789376867008
+bank_months_count,0.014082695989981305
+date_of_birth_distinct_emails_4w,0.013688551157113087
+days_since_request,0.013628366572229624
+intended_balcon_amount,0.012432189227768292
+email_is_free,0.012065782502743724
+customer_age,0.01184171393106471
+employment_status (all levels),0.010898367115031851
+device_distinct_emails_8w,0.010653632074842889
+velocity_24h,0.01000761175331819
+zip_count_4w,0.009954945907303728
+session_length_in_minutes,0.009511666585607141
+proposed_credit_limit,0.009483092678510477
+velocity_6h,0.007170613041840826
+payment_type (all levels),0.0027567069014854105
+foreign_request,0.001595806013078539
+phone_mobile_valid,0.0011266146525702125
+intended_balcon_amount_is_missing,0.000474417124710772
+prev_address_months_count_is_missing,0.00022083850033834864
+bank_months_count_is_missing,0.00014612166250131884
+source (all levels),2.906576277643526e-05
+current_address_months_count_is_missing,0.0

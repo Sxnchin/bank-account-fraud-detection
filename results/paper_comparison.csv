@@ -1,0 +1,7 @@
+source,recall_at_5fpr,ci_low,ci_high
+"Paper - LightGBM, best of 100 (selected on test)",0.558,,
+"Paper - LightGBM, top-5 of 100 (mean)",0.554,,
+"Paper - LightGBM, median of 100",0.529,,
+Ours - Logistic regression,0.5066018068102849,0.4879003127828713,0.5238194605768863
+Ours - LightGBM,0.5382209867963864,0.5192401722707102,0.5575517839160118
+Ours - Random forest,0.5166782487838777,0.4992234628251327,0.5356364860716781
