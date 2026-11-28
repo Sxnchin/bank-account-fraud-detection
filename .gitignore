@@ -11,6 +11,10 @@ __pycache__/
 venv/
 .ipynb_checkpoints/
 
+# --- Written summaries and run logs (generated locally by the scripts) ---
+results/*.md
+results/*.txt
+
 # --- Model artifacts ---
 models/
 *.pkl
